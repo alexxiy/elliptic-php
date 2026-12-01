@@ -35,7 +35,7 @@ class JPoint extends \Elliptic\Curve\BaseCurve\Point
         if( !$this->z->red )
             $this->z = $this->z->toRed($this->curve->red);
 
-        return $this->zOne = $this->z == $this->curve->one;
+        $this->zOne = $this->z == $this->curve->one;
     }
 
     public function toP()
